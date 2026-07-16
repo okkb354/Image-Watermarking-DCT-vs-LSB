@@ -1,0 +1,15 @@
+=== Mean Normalised Correlation (NC) over 3 cover images ===
+method          Baseline LSB  Improved DCT
+attack                                    
+None (clean)           1.000         0.998
+JPEG (Q=50)            0.056         0.995
+Gaussian noise        -0.020         0.993
+Resize (50%)          -0.010         0.574
+Gaussian blur          0.059         0.570
+Cropping (25%)         0.574         0.806
+
+=== Imperceptibility (clean), mean over 3 images ===
+                PSNR  SSIM
+method                    
+Baseline LSB  80.039  1.00
+Improved DCT  41.147  0.97
